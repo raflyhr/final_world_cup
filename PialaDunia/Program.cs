@@ -7,24 +7,24 @@ namespace PialaDunia
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("==============================================");
+            Console.WriteLine("────────────────────────────────────────────────");
             Console.WriteLine("   SISTEM MANAJEMEN PIALA DUNIA 2026");
             Console.WriteLine("   Implementasi 4 Pilar OOP - C#");
-            Console.WriteLine("==============================================\n");
+            Console.WriteLine("────────────────────────────────────────────────\n");
 
-            // =============================================
+           
             // ABSTRACTION
             // Peserta adalah kelas abstrak, tidak bisa
             // langsung dipakai. Harus lewat turunannya.
-            // =============================================
+            
             Console.WriteLine("--- ABSTRACTION ---");
             Console.WriteLine("Peserta adalah abstract class.");
             Console.WriteLine("Yang bisa dibuat adalah Tim dan Pemain sebagai turunannya.\n");
 
-            // =============================================
+           
             // ENCAPSULATION
             // Field private, akses lewat property/method
-            // =============================================
+           
             Console.WriteLine("--- ENCAPSULATION ---");
 
             // buat tim Argentina
@@ -64,11 +64,11 @@ namespace PialaDunia
             Console.WriteLine($"Gol awal Messi (field private, akses via property): {messi.GolDicetak}");
             Console.WriteLine($"Usia Messi divalidasi saat di-set: {messi.Usia} tahun");
 
-            // =============================================
+            
             // INHERITANCE
             // Penyerang, Kiper, Bek mewarisi Pemain
             // Pemain dan Tim mewarisi Peserta (abstract)
-            // =============================================
+          
             Console.WriteLine("\n--- INHERITANCE ---");
             Console.WriteLine("Hierarchy: Peserta(abstract) -> Pemain -> Penyerang/Kiper/Bek");
             Console.WriteLine("           Peserta(abstract) -> Tim\n");
@@ -83,11 +83,11 @@ namespace PialaDunia
                 Console.WriteLine($"  {p.GetType().Name} => {p.Nama}, Peran: {p.GetPeran()}");
             }
 
-            // =============================================
+           
             // POLYMORPHISM
             // 1. Virtual method - override per kelas
             // 2. Interface ITaktik dan IPerforma
-            // =============================================
+           
             Console.WriteLine("\n--- POLYMORPHISM ---");
 
             Console.WriteLine("\n1. Virtual Method Override - Aksi():");
@@ -127,19 +127,19 @@ namespace PialaDunia
             foreach (Pemain p in semuaPemain)
                 p.TampilStatistik();
 
-            // =============================================
+            
             // SIMULASI PERTANDINGAN
-            // =============================================
-            Console.WriteLine("\n==============================================");
+            
+            Console.WriteLine("\n────────────────────────────────────────────────");
             Console.WriteLine("   SIMULASI PERTANDINGAN FINAL PIALA DUNIA");
-            Console.WriteLine("==============================================");
+            Console.WriteLine("────────────────────────────────────────────────\n");
 
             var final = new Pertandingan(argentina, prancis, "MetLife Stadium, New Jersey");
             final.Mainkan();
 
-            // =============================================
+            
             // HASIL AKHIR
-            // =============================================
+           
             Console.WriteLine("\n--- HASIL AKHIR TIM ---");
             argentina.TampilInfo();
             prancis.TampilInfo();
