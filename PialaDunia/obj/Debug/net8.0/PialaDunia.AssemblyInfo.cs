@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PialaDunia")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ac44d23dc62079bdde7b655a599e1ff1357e6caf")]
 [assembly: System.Reflection.AssemblyProductAttribute("PialaDunia")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PialaDunia")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

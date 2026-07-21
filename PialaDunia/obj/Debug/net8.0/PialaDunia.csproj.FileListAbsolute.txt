@@ -12,3 +12,4 @@
 /home/rafury/coding/final_pemrograman/PialaDunia/obj/Debug/net8.0/PialaDunia.pdb
 /home/rafury/coding/final_pemrograman/PialaDunia/obj/Debug/net8.0/PialaDunia.genruntimeconfig.cache
 /home/rafury/coding/final_pemrograman/PialaDunia/obj/Debug/net8.0/ref/PialaDunia.dll
+/home/rafury/coding/final_pemrograman/PialaDunia/obj/Debug/net8.0/PialaDunia.sourcelink.json
