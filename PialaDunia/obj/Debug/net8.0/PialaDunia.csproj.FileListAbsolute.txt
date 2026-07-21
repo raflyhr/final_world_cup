@@ -1,0 +1,14 @@
+/home/rafury/coding/final_pemrograman/PialaDunia/bin/Debug/net8.0/PialaDunia
+/home/rafury/coding/final_pemrograman/PialaDunia/bin/Debug/net8.0/PialaDunia.deps.json
+/home/rafury/coding/final_pemrograman/PialaDunia/bin/Debug/net8.0/PialaDunia.runtimeconfig.json
+/home/rafury/coding/final_pemrograman/PialaDunia/bin/Debug/net8.0/PialaDunia.dll
+/home/rafury/coding/final_pemrograman/PialaDunia/bin/Debug/net8.0/PialaDunia.pdb
+/home/rafury/coding/final_pemrograman/PialaDunia/obj/Debug/net8.0/PialaDunia.GeneratedMSBuildEditorConfig.editorconfig
+/home/rafury/coding/final_pemrograman/PialaDunia/obj/Debug/net8.0/PialaDunia.AssemblyInfoInputs.cache
+/home/rafury/coding/final_pemrograman/PialaDunia/obj/Debug/net8.0/PialaDunia.AssemblyInfo.cs
+/home/rafury/coding/final_pemrograman/PialaDunia/obj/Debug/net8.0/PialaDunia.csproj.CoreCompileInputs.cache
+/home/rafury/coding/final_pemrograman/PialaDunia/obj/Debug/net8.0/PialaDunia.dll
+/home/rafury/coding/final_pemrograman/PialaDunia/obj/Debug/net8.0/refint/PialaDunia.dll
+/home/rafury/coding/final_pemrograman/PialaDunia/obj/Debug/net8.0/PialaDunia.pdb
+/home/rafury/coding/final_pemrograman/PialaDunia/obj/Debug/net8.0/PialaDunia.genruntimeconfig.cache
+/home/rafury/coding/final_pemrograman/PialaDunia/obj/Debug/net8.0/ref/PialaDunia.dll
